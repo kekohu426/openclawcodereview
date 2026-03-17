@@ -18,4 +18,6 @@ if (root) {
       <TestApp />
     </React.StrictMode>
   )
+} else {
+  console.error('找不到 root 元素！')
 }
